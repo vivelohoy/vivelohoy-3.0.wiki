@@ -9,7 +9,8 @@ Friday - DB Load
 Thursday - DB Dump / Media sync
 [Checklist](https://github.com/vivelohoy/wp-migrate-scripts/)
 
-Soft Launch
+## Soft Launch
+
 * “better” front page
 * nav / menu
 * story/ mobile
@@ -22,7 +23,7 @@ Soft Launch
 * author page
 * training
 
-Post-Soft Launch Priorities
+## Post-Soft Launch Priorities
 1. Responsive Ads
 2. Browserstack
 3. Registration
@@ -35,8 +36,8 @@ Post-Soft Launch Priorities
 10. atomic sharing
 11. style guide
 
-THIRD COLUMN
-* ratings for homepage
+## THIRD COLUMN
+* ratings for homepage - vote up/down
 * better analytics
 * endless scroll
 * Barley
@@ -46,3 +47,4 @@ THIRD COLUMN
 * text ads captions 
 * auto publish wires
 * breaking news “blog/div"
+* showing popularity on homepage - number of views, shares
