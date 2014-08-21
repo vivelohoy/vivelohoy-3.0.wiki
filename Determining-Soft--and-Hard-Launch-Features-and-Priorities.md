@@ -14,34 +14,35 @@ Thursday - DB Dump / Media sync
   * nav / menu
   * story/ mobile
 * take out switch of home page (between list view and thumb view)
-* omniture
-* google analytics
+* [[Omniture]]
+* [[Google Analytics]]
 * ads on desktop
 * jetpack social syndication
 * attachment page
 * author page
 * training
+* [[TypeKit fonts]]
 
 ## Post-Soft Launch Priorities
-1. Responsive Ads
-2. Browserstack
-3. Registration
+1. [[Responsive Ads]]
+2. [[Browserstack]]
+3. [[User Registration]]
 4. Comments
 5. Contributors
-6. Attachment Page Plus
-7. Email Newsletters
-8. edit flow
+6. [[Attachment Page Plus]]
+7. [[Email Newsletters]]
+8. [[EditFlow]]
 9. ACF/CPT
-10. atomic sharing
-11. style guide
+10. [[Atomic Sharing]]
+11. [[Content Creation Style Guide]]
 
 ## THIRD COLUMN
 * ratings for homepage - vote up/down
 * better analytics
 * endless scroll
-* Barley
+* [Barley](http://getbarley.com/)
 * Photosite(attachment page with carousel, showing all attachment photos, exif)
-* Phonegap
+* [PhoneGap](http://phonegap.com/)
 * Carousel for gallery post type
 * text ads captions 
 * auto publish wires
