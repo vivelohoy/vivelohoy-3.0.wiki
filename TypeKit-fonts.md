@@ -24,3 +24,26 @@ Code in above script that specifies the fonts and their respective features:
         value: '"arvo",sans-serif'
     }]));
 ```
+
+```
+Hello Fernando Diaz,
+
+We’ve activated your subscription. Thank you for using Typekit!
+
+Name: Fernando Diaz
+Plan: Personal Plan
+Amount: $24.99
+Date: August 21, 2014
+Transaction ID: 9mxz7b2
+
+You can view and print an invoice for this charge at https://typekit.com/account/invoices/9mxz7b2.
+
+Your next charge from Typekit will be on August 21, 2015 in the amount of $24.99.
+
+You may cancel, upgrade, or downgrade your plan at any time at https://typekit.com/account.
+
+Best,
+The Typekit Team
+
+Questions? support@typekit.com
+```
