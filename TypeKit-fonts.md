@@ -1,7 +1,18 @@
+## Vivelohoy 3.0 TypeKit Use
+
+Embed the following in the `<head>` element for every page that will use the TypeKit fonts:
+
+```html
+<script type="text/javascript" src="//use.typekit.net/ozj6nrg.js"></script>
+<script type="text/javascript">try{Typekit.load();}catch(e){}</script>
+```
+
+## Vivelohoy 2.0 TypeKit Use
+
 TypeKit fonts currently used on Vivelohoy 2.0:
-* ff-tisa-web-pro
-* freight-sans-pro
-* arvo
+* [ff-tisa-web-pro](https://typekit.com/fonts/ff-tisa-web-pro) - requires Personal plan ($24.99/year)
+* [freight-sans-pro](https://typekit.com/fonts/freight-sans-pro) - requires Portfolio plan ($49.99/year)
+* [arvo](https://typekit.com/fonts/arvo) - requires Personal plan ($24.99/year)
 
 Script that's included: http://use.typekit.com/oqk1tfp.js
 
@@ -25,6 +36,8 @@ Code in above script that specifies the fonts and their respective features:
     }]));
 ```
 
+## Current TypeKit Account
+
 ```
 Hello Fernando Diaz,
 
@@ -47,3 +60,34 @@ The Typekit Team
 
 Questions? support@typekit.com
 ```
+
+### TypeKit Plan Pricing and Features
+
+https://typekit.com/plans
+
+* Personal
+  * Choose from 2500+ fonts
+  * 50,000 pageviews/month
+  * 2 websites
+  * 5 fonts per site
+  * $24.99/year
+* Portfolio
+  * Choose from 4200+ fonts
+  * 500,000 pageviews/month
+  * Unlimited websites
+  * Unlimited fonts per site
+  * $49.99/year
+* Performance
+  * Choose from 4200+ fonts
+  * 1 M pageviews/month
+  * Unlimited websites
+  * Unlimited fonts per site
+  * $99.99/year
+* [Business](https://typekit.com/plans/business)
+  * More fonts synced
+  * Guaranteed Uptime
+  * VIP Support
+  * Pricing:
+    * $40/month - 2 M pageviews/month
+    * $100/month - 5 M pageviews/month
+    * $200/month - 10 M pageviews/month
