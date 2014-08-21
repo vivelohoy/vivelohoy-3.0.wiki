@@ -10,19 +10,19 @@ Thursday - DB Dump / Media sync
 [Checklist](https://github.com/vivelohoy/wp-migrate-scripts/)
 
 ## Soft Launch
-[ ] “better” front page
-  [ ] nav / menu
-  [ ] story/ mobile
-[ ] take out switch of home page (between list view and thumb view)
-[ ] [[Omniture]]
-[ ] [[Google Analytics]]
-[ ] ads on desktop
-[ ] jetpack social syndication
-[ ] attachment page
-[ ] author page
-[ ] training
-[ ] [[TypeKit fonts]]
-[ ] File bug in JetPack support forums for admin showing in Spanish
+ [ ] “better” front page
+   [ ] nav / menu
+   [ ] story/ mobile
+ [ ] take out switch of home page (between list view and thumb view)
+ [ ] [[Omniture]]
+ [ ] [[Google Analytics]]
+ [ ] ads on desktop
+ [ ] jetpack social syndication
+ [ ] attachment page
+ [ ] author page
+ [ ] training
+ [ ] [[TypeKit fonts]]
+ [ ] File bug in JetPack support forums for admin showing in Spanish
 
 ## Post-Soft Launch Priorities
 1. [[Responsive Ads]]
