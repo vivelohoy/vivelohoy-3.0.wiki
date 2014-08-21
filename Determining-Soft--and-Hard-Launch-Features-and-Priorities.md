@@ -11,8 +11,8 @@ Thursday - DB Dump / Media sync
 
 ## Soft Launch
 * [ ] “better” front page
-*   [ ] nav / menu
-*   [ ] story/ mobile
+  * nav / menu
+  * story/ mobile
 * [ ] take out switch of home page (between list view and thumb view)
 * [ ] [[Omniture]]
 * [ ] [[Google Analytics]]
