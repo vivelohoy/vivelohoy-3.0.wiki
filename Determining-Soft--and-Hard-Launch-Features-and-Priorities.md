@@ -49,3 +49,6 @@ Thursday - DB Dump / Media sync
 * auto publish wires
 * breaking news “blog/div"
 * showing popularity on homepage - number of views, shares
+
+## FOURTH COLUMN
+* Analytics reports on content broken down by author
