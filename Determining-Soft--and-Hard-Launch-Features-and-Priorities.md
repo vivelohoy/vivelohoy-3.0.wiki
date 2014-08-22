@@ -22,7 +22,7 @@ Thursday - DB Dump / Media sync
 * author page
 * training
 * [[TypeKit fonts]]
-* File bug in JetPack support forums for admin showing in Spanish
+* [File bug in JetPack support forums for admin showing in Spanish](https://github.com/Automattic/jetpack/issues/1027)
 
 ## Post-Soft Launch Priorities
 1. [[Responsive Ads]]
