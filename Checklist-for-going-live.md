@@ -6,7 +6,7 @@
   - [ ] Verify twentythirteen-child theme is activated
   - [ ] Remove unused pages, see #105 
   - [ ] Verify Global Navigation Menu settings
-        - [ ] Change link to video option to video category
+        - [ ] Remove the Video link in menu
   - [ ] Verify JetPack still installed with Publicize and Shortcode Embeds components activated, connected to wordpress.com with holavivelohoy account
   - [ ] Verify BJ Lazy Load plugin installed with lazy loading disabled for iframes
   - [ ] Verify [Whitelist IP for Limit Login Attempts](http://wordpress.org/plugins/whitelist-ip-for-limit-login-attempts/) is installed and has `163.192.12.1 # Tribune Office` entered
