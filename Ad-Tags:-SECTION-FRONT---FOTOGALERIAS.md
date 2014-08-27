@@ -1,0 +1,118 @@
+# SECTION FRONT - FOTOGALERIAS
+
+## Description
+
+These ads should appear on the page showing all stories in the category Fotogalerias; basically, the listing of all photo galleries. This page has a top and bottom leaderboard and two leaderboards in the headline list.
+
+This page, like all section front pages, shows a headline list similar to the [[Home Page (headline list)|Ad Tags: HOME PAGE HEADLINE LIST]].
+
+## Ad Tags Organization
+
+| Position | Adslot | Size    | Notes              | div id                          |
+| -------- | ------ | ------- | ------------------ | ------------------------------- |
+| 1        | 1      | 728x90  | Top Leaderboard    | div-gpt-ad-766198326707162480-1 |
+| 2        | 2      | 728x90  |                    | div-gpt-ad-766198326707162480-2 |
+| 3        | 3      | 728x90  |                    | div-gpt-ad-766198326707162480-3 |
+| 4        | 4      | 728x90  | Bottom Leaderboard | div-gpt-ad-766198326707162480-4 |
+
+
+## Code
+
+```html
+<!--
+SECTION FRONT - FOTOGALERIAS
+ ▄▄ ▗▄▄▖ ▗▄ ▄▄▄▖▗▄▄  ▄▄ ▗▖ ▖    ▗▄▄▖▗▄▄  ▄▄ ▗▖ ▖▄▄▄▖            ▗▄▄▖ ▄▄ ▄▄▄▖ ▄▄  ▗▄  ▗▖ ▗   ▗▄▄▖▗▄▄ ▗▄▄  ▗▖  ▄▄
+▐▘ ▘▐   ▗▘ ▘ ▐   ▐  ▗▘▝▖▐▚ ▌    ▐   ▐ ▝▌▗▘▝▖▐▚ ▌ ▐              ▐   ▗▘▝▖ ▐  ▗▘▝▖▗▘ ▘ ▐▌ ▐   ▐   ▐ ▝▌ ▐   ▐▌ ▐▘ ▘
+▝▙▄ ▐▄▄▖▐    ▐   ▐  ▐  ▌▐▐▖▌    ▐▄▄▖▐▄▄▘▐  ▌▐▐▖▌ ▐              ▐▄▄▖▐  ▌ ▐  ▐  ▌▐ ▗▖ ▌▐ ▐   ▐▄▄▖▐▄▄▘ ▐   ▌▐ ▝▙▄
+  ▝▌▐   ▐    ▐   ▐  ▐  ▌▐ ▌▌    ▐   ▐ ▝▖▐  ▌▐ ▌▌ ▐       ▀▘     ▐   ▐  ▌ ▐  ▐  ▌▐  ▌ ▙▟ ▐   ▐   ▐ ▝▖ ▐   ▙▟   ▝▌
+▝▄▟▘▐▄▄▖ ▚▄▘ ▐  ▗▟▄  ▙▟ ▐ ▐▌    ▐   ▐  ▘ ▙▟ ▐ ▐▌ ▐              ▐    ▙▟  ▐   ▙▟  ▚▄▘▐  ▌▐▄▄▖▐▄▄▖▐  ▘▗▟▄ ▐  ▌▝▄▟▘
+-->
+
+<!--
+HEADER CODE
+▗  ▖▗▄▄▖ ▗▖ ▗▄▖ ▗▄▄▖▗▄▄      ▗▄  ▄▄ ▗▄▖ ▗▄▄▖
+▐  ▌▐    ▐▌ ▐ ▝▖▐   ▐ ▝▌    ▗▘ ▘▗▘▝▖▐ ▝▖▐
+▐▄▄▌▐▄▄▖ ▌▐ ▐  ▌▐▄▄▖▐▄▄▘    ▐   ▐  ▌▐  ▌▐▄▄▖
+▐  ▌▐    ▙▟ ▐  ▌▐   ▐ ▝▖    ▐   ▐  ▌▐  ▌▐
+▐  ▌▐▄▄▖▐  ▌▐▄▞ ▐▄▄▖▐  ▘     ▚▄▘ ▙▟ ▐▄▞ ▐▄▄▖
+-->
+<!-- Start: GPT Async -->
+<script type='text/javascript'>
+    var gptadslots=[];
+    var googletag = googletag || {};
+    googletag.cmd = googletag.cmd || [];
+    (function(){ var gads = document.createElement('script');
+        gads.async = true; gads.type = 'text/javascript';
+        var useSSL = 'https:' == document.location.protocol;
+        gads.src = (useSSL ? 'https:' : 'http:') + '//www.googletagservices.com/tag/js/gpt.js';
+        var node = document.getElementsByTagName('script')[0];
+        node.parentNode.insertBefore(gads, node);
+    })();
+</script>
+
+<script type="text/javascript">
+    googletag.cmd.push(function() {
+
+        //Adslot 1 declaration
+        gptadslots[1]= googletag.defineSlot('/4011/trb.vivelohoy2/fotogalerias', [[728,90]],'div-gpt-ad-766198326707162480-1').setTargeting('pos',['1']).addService(googletag.pubads());
+
+        //Adslot 2 declaration
+        gptadslots[2]= googletag.defineSlot('/4011/trb.vivelohoy2/fotogalerias', [[728,90]],'div-gpt-ad-766198326707162480-2').setTargeting('pos',['2']).addService(googletag.pubads());
+
+        //Adslot 3 declaration
+        gptadslots[3]= googletag.defineSlot('/4011/trb.vivelohoy2/fotogalerias', [[728,90]],'div-gpt-ad-766198326707162480-3').setTargeting('pos',['3']).addService(googletag.pubads());
+
+        //Adslot 4 declaration
+        gptadslots[4]= googletag.defineSlot('/4011/trb.vivelohoy2/fotogalerias', [[728,90]],'div-gpt-ad-766198326707162480-4').setTargeting('pos',['4']).addService(googletag.pubads());
+
+        googletag.pubads().setTargeting('ptype',['sf']);
+        googletag.pubads().enableAsyncRendering();
+        googletag.enableServices();
+    });
+</script>
+<!-- End: GPT -->
+<!-- 
+BODY TAGS
+▗▄▄  ▄▄ ▗▄▖ ▖  ▖    ▄▄▄▖ ▗▖  ▗▄  ▄▄
+▐  ▌▗▘▝▖▐ ▝▖▝▖▞      ▐   ▐▌ ▗▘ ▘▐▘ ▘
+▐▄▄▘▐  ▌▐  ▌ ▜▘      ▐   ▌▐ ▐ ▗▖▝▙▄
+▐  ▌▐  ▌▐  ▌ ▐       ▐   ▙▟ ▐  ▌  ▝▌
+▐▄▄▘ ▙▟ ▐▄▞  ▐       ▐  ▐  ▌ ▚▄▘▝▄▟▘ 
+-->
+
+<!-- Beginning Async AdSlot 1 for Ad unit trb.vivelohoy2/fotogalerias  ### size: [[728,90]] -->
+<!-- Adslot's refresh function: googletag.pubads().refresh([gptadslots[1]]) -->
+<div id='div-gpt-ad-766198326707162480-1'>
+    <script type='text/javascript'>
+        googletag.cmd.push(function() { googletag.display('div-gpt-ad-766198326707162480-1'); });
+    </script>
+</div>
+<!-- End AdSlot 1 -->
+
+<!-- Beginning Async AdSlot 2 for Ad unit trb.vivelohoy2/fotogalerias  ### size: [[728,90]] -->
+<!-- Adslot's refresh function: googletag.pubads().refresh([gptadslots[2]]) -->
+<div id='div-gpt-ad-766198326707162480-2'>
+    <script type='text/javascript'>
+        googletag.cmd.push(function() { googletag.display('div-gpt-ad-766198326707162480-2'); });
+    </script>
+</div>
+<!-- End AdSlot 2 -->
+
+<!-- Beginning Async AdSlot 3 for Ad unit trb.vivelohoy2/fotogalerias  ### size: [[728,90]] -->
+<!-- Adslot's refresh function: googletag.pubads().refresh([gptadslots[3]]) -->
+<div id='div-gpt-ad-766198326707162480-3'>
+    <script type='text/javascript'>
+        googletag.cmd.push(function() { googletag.display('div-gpt-ad-766198326707162480-3'); });
+    </script>
+</div>
+<!-- End AdSlot 3 -->
+
+<!-- Beginning Async AdSlot 4 for Ad unit trb.vivelohoy2/fotogalerias  ### size: [[728,90]] -->
+<!-- Adslot's refresh function: googletag.pubads().refresh([gptadslots[4]]) -->
+<div id='div-gpt-ad-766198326707162480-4'>
+    <script type='text/javascript'>
+        googletag.cmd.push(function() { googletag.display('div-gpt-ad-766198326707162480-4'); });
+    </script>
+</div>
+<!-- End AdSlot 4 -->
+```
