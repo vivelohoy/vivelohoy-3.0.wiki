@@ -1,0 +1,25 @@
+- [ ] Full database dump from TribApps hosting on a Thursday
+- [ ] clean up database dump following procedure in https://github.com/vivelohoy/wp-migrate-scripts#database-migration-sequence
+- [ ] Upload database dump to WPEngine and notify Tony Gilharry that we need it to be imported, replacing everything that's there **this should be done by End Of Day Friday**
+- [ ] Reset WordPress settings on Production
+  - [ ] Verify user roles - Administrator / Editor / Subscriber as described in #54 
+  - [ ] Verify twentythirteen-child theme is activated
+  - [ ] Remove unused pages, see #105 
+  - [ ] Verify Global Navigation Menu settings
+        - [ ] Change link to video option to video category
+  - [ ] Verify JetPack still installed with Publicize and Shortcode Embeds components activated, connected to wordpress.com with holavivelohoy account
+  - [ ] Verify BJ Lazy Load plugin installed with lazy loading disabled for iframes
+  - [ ] Verify [Whitelist IP for Limit Login Attempts](http://wordpress.org/plugins/whitelist-ip-for-limit-login-attempts/) is installed and has `163.192.12.1 # Tribune Office` entered
+  - [ ] Verify Yoast Plugin settings are same from old site, if not see #14 
+    - [ ] Hide the Wordpress SEO Meta Box via the Yoast Settings under Titles & Meta > Post Types
+  - [ ] Uncheck Discourage Search Engine Visibility under Reading Settings
+- [ ] Copy Production settings to Staging
+- [ ] After EOD Friday, transfer posts created since database dump was done
+- [ ] After EOD Friday, sync latest `wp-content/uploads/2014/` media from TribApps hosting to S3 bucket, then transfer from S3 bucket to WPEngine Production SFTP
+- [ ] DNS A Record switch at midnight Saturday morning
+- [ ] Verify WordPress settings in Production and Staging say `vivelohoy.com`
+- [ ] Switch Google Analytics
+  - [ ] Upgrade Google Analytics to Universal Analytics
+  - [ ] Embed new code in Vivelohoy 3.0
+  - [ ] Test tracking, make sure Google can see it
+- [ ] Switch Omniture Analytics
