@@ -1,0 +1,280 @@
+We have an awful lot of categories carried over from the old content. To be precise, with the following SQL query we can determine exactly how many:
+
+```SQL
+SELECT COUNT(*) FROM `wp_terms`
+JOIN `wp_term_taxonomy`
+    ON wp_terms.term_id = wp_term_taxonomy.term_id
+WHERE wp_term_taxonomy.taxonomy = "category";
+```
+
+__1059 categories__. Holy cow. Let's see how they're actually used.
+
+With this query we can find out how many posts belong to each category, ordered in descending popularity:
+
+```SQL
+SELECT COUNT(*) AS Count, wp_terms.name as Category
+FROM  `wp_terms` 
+JOIN  `wp_term_taxonomy` 
+JOIN  `wp_term_relationships` 
+JOIN  `wp_posts` 
+    ON wp_terms.term_id = wp_term_taxonomy.term_id
+    AND wp_term_taxonomy.term_taxonomy_id = wp_term_relationships.term_taxonomy_id
+    AND wp_term_relationships.object_id = wp_posts.ID
+WHERE wp_term_taxonomy.taxonomy = "category"
+GROUP BY Category
+ORDER BY Count DESC;
+```
+
+### Results:
+
+| Count | Category |
+| -----:| -------- |
+| 10220 | Noticias |
+| 5745 | Deportes |
+| 5481 | Chicago |
+| 4429 | Entretenimiento |
+| 3095 | Mundo |
+| 2971 | EEUU |
+| 2770 | Fútbol |
+| 1584 | Los Ángeles |
+| 1322 | Música |
+| 1062 | Fotogalerías |
+| 818 | Cine |
+| 782 | Boxeo |
+| 699 | Negocios |
+| 465 | NFL |
+| 465 | Uncategorized |
+| 427 | Béisbol |
+| 420 | Cultura |
+| 417 | Vida |
+| 372 | Basquetbol |
+| 335 | English |
+| 168 | Olimpiadas |
+| 157 | Opinión |
+| 106 | Literatura |
+| 97 | Automovilismo |
+| 79 | América Latina |
+| 69 | Padres |
+| 64 | MMA |
+| 61 | Tenis |
+| 60 | México |
+| 44 | Atletismo |
+| 29 | Technologia |
+| 28 | immigration |
+| 26 | Ciclismo |
+| 25 | politics |
+| 17 | government |
+| 16 | patrocinado |
+| 16 | election |
+| 13 | crime, law and justice |
+| 13 | politics (general) |
+| 12 | Inmigración |
+| 11 | crime |
+| 11 | music |
+| 10 | arts, culture and entertainment |
+| 10 | lifestyle and leisure |
+| 10 | basketball |
+| 9 | culture (general) |
+| 9 | cinema |
+| 8 | people |
+| 8 | Emprendedores |
+| 7 | health |
+| 7 | government debt |
+| 7 | Sin categoría |
+| 7 | political campaigns |
+| 7 | drug trafficking |
+| 7 | technology (general) |
+| 6 | economy (general) |
+| 6 | sport |
+| 6 | political candidates |
+| 6 | Narcotráfico |
+| 6 | Política |
+| 6 | law enforcement |
+| 6 | religion and belief |
+| 6 | Violencia Domestica |
+| 6 | human interest |
+| 5 | diplomacy |
+| 5 | Baloncesto |
+| 5 | human rights |
+| 5 | Deporte |
+| 5 | national elections |
+| 5 | national government |
+| 5 | labour |
+| 5 | Bazar |
+| 5 | company information |
+| 4 | social issues (general) |
+| 4 | food |
+| 4 | minority group |
+| 4 | islam |
+| 4 | family |
+| 4 | education |
+| 4 | racism |
+| 4 | economy, business and finance |
+| 4 | migration |
+| 4 | police |
+| 4 | religious conflict |
+| 4 | genocide |
+| 4 | Illinois |
+| 4 | healthcare policy |
+| 4 | debt market |
+| 4 | Arte, cultura e espectáculos |
+| 4 | arrest |
+| 4 | arts (general) |
+| 4 | population |
+| 4 | social issue |
+| 4 | civil rights |
+| 4 | political systems |
+| 3 | senior citizens |
+| 3 | government health care |
+| 3 | demographics |
+| 3 | crisis |
+| 3 | refugee |
+| 3 | ethics |
+| 3 | discrimination |
+| 3 | voting |
+| 3 | civil war |
+| 3 | Eleccións nacionais |
+| 3 | Espectáculos (xeral) |
+| 3 | Fotografía |
+| 3 | Moda |
+| 3 | Eleccións |
+| 3 | natural disasters |
+| 3 | computing and information technology |
+| 3 | mass media |
+| 3 | literature |
+| 3 | boxing |
+| 3 | history |
+| 3 | conflict (general) |
+| 3 | National Basketball Association (North American Professional) |
+| 3 | justice and rights |
+| 3 | gays and lesbians |
+| 3 | belief (faith) |
+| 3 | macro economics |
+| 2 | energy |
+| 2 | oil and gas - upstream activities |
+| 2 | award and prize |
+| 2 | economic indicator |
+| 2 | (US) National Football League (NFL) (North American) |
+| 2 | illegal immigrants |
+| 2 | population and census |
+| 2 | accomplishment |
+| 2 | political dissent |
+| 2 | photography |
+| 2 | religious event |
+| 2 | employment |
+| 2 | government aid |
+| 2 | Inmigrantes ilegais |
+| 2 | treaty and international organisation-DEPRECATED |
+| 2 | parties and movements |
+| 2 | national or ethnic minority |
+| 2 | language |
+| 2 | entertainment (general) |
+| 2 | state budget and tax |
+| 2 | corruption |
+| 2 | customs and tradition |
+| 2 | Homosexualidade |
+| 2 | disaster and accident |
+| 2 | cultural development |
+| 2 | democracy |
+| 2 | commodity markets |
+| 2 | war |
+| 2 | Familia |
+| 2 | Negocios (xeral) |
+| 2 | christianity |
+| 2 | film festival |
+| 2 | Papa |
+| 2 | religious leader |
+| 2 | Migración |
+| 2 | civil unrest |
+| 2 | judaism |
+| 2 | marriage |
+| 2 | Automobilismo |
+| 2 | Música popular |
+| 1 | international military intervention |
+| 1 | gaming and lottery |
+| 1 | Funeral |
+| 1 | Estudantes |
+| 1 | engineering |
+| 1 | telecommunication service |
+| 1 | Racismo |
+| 1 | festive event (including carnival) |
+| 1 | Crime organizado |
+| 1 | relief and aid organisation |
+| 1 | defence |
+| 1 | celebrity |
+| 1 | Política económica |
+| 1 | news agency |
+| 1 | criminal |
+| 1 | pollution |
+| 1 | human mishap |
+| 1 | Economía (xeral) |
+| 1 | Teatro |
+| 1 | death and dying |
+| 1 | music industry |
+| 1 | consultancy service |
+| 1 | shooting |
+| 1 | cinema industry |
+| 1 | Extradición |
+| 1 | Sida |
+| 1 | Adiccións |
+| 1 | environmental issue |
+| 1 | securities |
+| 1 | Rock and Roll |
+| 1 | unrest, conflicts and war |
+| 1 | health insurance |
+| 1 | Investigación |
+| 1 | oil and gas - downstream activities |
+| 1 | religious festival or holiday |
+| 1 | television |
+| 1 | medicine |
+| 1 | laws |
+| 1 | financial and business service |
+| 1 | disaster (general) |
+| 1 | security measures |
+| 1 | Bibliotecas e museos |
+| 1 | environmental politics |
+| 1 | manufacturing and engineering |
+| 1 | unemployment |
+| 1 | business (general) |
+| 1 | pope |
+| 1 | Candidatos políticos |
+| 1 | Campañas políticas |
+| 1 | software |
+| 1 | retail |
+| 1 | online |
+| 1 | abusive behaviour |
+| 1 | process industry |
+| 1 | social problems |
+| 1 | inflation and deflation |
+| 1 | media |
+| 1 | abortion |
+| 1 | consumer goods |
+| 1 | society |
+| 1 | family planning |
+| 1 | war crime |
+| 1 | energy and resource |
+| 1 | church and state relations |
+| 1 | stock activity |
+| 1 | fishing |
+| 1 | television industry |
+| 1 | disabled |
+| 1 | teen-agers |
+| 1 | values |
+| 1 | environmental pollution |
+| 1 | students |
+| 1 | credit and debt |
+| 1 | economic policy |
+| 1 | parliament |
+| 1 | constitution |
+| 1 | fashion |
+| 1 | international relations-DEPRECATED |
+| 1 | global warming |
+| 1 | peace negotiations-DEPRECATED |
+| 1 | road transport |
+| 1 | health treatment |
+| 1 | AIDS |
+| 1 | massacre |
+| 1 | personal weapon control |
+| 1 | telecommunication equipment |
+
+Only 247 categories are listed here, indicating that __812 categories exist but aren't even being used__. All 1059 categories are shown in the tiny All Categories box every time a user creates a post, which, besides making category selection cumbersome, just adds to the weight of that admin page being served every time.
