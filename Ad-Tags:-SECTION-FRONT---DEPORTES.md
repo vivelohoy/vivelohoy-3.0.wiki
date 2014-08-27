@@ -8,12 +8,12 @@ This page, like all section front pages, shows a headline list similar to the [[
 
 ## Ad Tags Organization
 
-| Position | Adslot | Size    | Notes              |
-| -------- | ------ | ------- | ------------------ |
-| 1        | 1      | 728x90  | Top Leaderboard    |
-| 2        | 2      | 728x90  |                    |
-| 3        | 3      | 728x90  |                    |
-| 4        | 4      | 728x90  | Bottom Leaderboard |
+| Position | Adslot | Size    | Notes              | div id                          |
+| -------- | ------ | ------- | ------------------ | ------------------------------- |
+| 1        | 1      | 728x90  | Top Leaderboard    | div-gpt-ad-373909649000370341-1 |
+| 2        | 2      | 728x90  |                    | div-gpt-ad-373909649000370341-2 |
+| 3        | 3      | 728x90  |                    | div-gpt-ad-373909649000370341-3 |
+| 4        | 4      | 728x90  | Bottom Leaderboard | div-gpt-ad-373909649000370341-4 |
 
 ## Code
 
