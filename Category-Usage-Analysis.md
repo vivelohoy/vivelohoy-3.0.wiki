@@ -278,3 +278,54 @@ ORDER BY Count DESC;
 | 1 | telecommunication equipment |
 
 Only 247 categories are listed here, indicating that __812 categories exist but aren't even being used__. All 1059 categories are shown in the tiny All Categories box every time a user creates a post, which, besides making category selection cumbersome, just adds to the weight of that admin page being served every time.
+
+To find all posts associated with a given category, let's use the example of the "basketball" category with 10 posts, we can use this query:
+
+```SQL
+SELECT  CONCAT(  "http://vivelohoy3.wpengine.com/basketball/", wp_posts.ID,  "/", wp_posts.post_name ) AS URL
+FROM  `wp_terms` 
+JOIN  `wp_term_taxonomy` 
+JOIN  `wp_term_relationships` 
+JOIN  `wp_posts` 
+    ON wp_terms.term_id = wp_term_taxonomy.term_id
+    AND wp_term_taxonomy.term_taxonomy_id = wp_term_relationships.term_taxonomy_id
+    AND wp_term_relationships.object_id = wp_posts.ID
+WHERE wp_term_taxonomy.taxonomy = "category"
+    AND wp_terms.name =  "basketball"
+```
+
+| URL |
+| --- |
+| http://vivelohoy3.wpengine.com/basketball/8173398/nba-miami-heat-y-lakers-comprometidos-con-etiqueta-de-favoritos |
+| http://vivelohoy3.wpengine.com/basketball/8181697/nba-spurs-y-bulls-debutan-con-buen-pie-en-la-nba-lakers-en-noche-de-brujas |
+| http://vivelohoy3.wpengine.com/basketball/8202379/nba-new-lakers-coach-dantoni-aims-for-return-of-showtime |
+| http://vivelohoy3.wpengine.com/basketball/8254911/los-clippers-consiguen-su-decimocuarto-triunfo-consecutivo |
+| http://vivelohoy3.wpengine.com/basketball/8255450/126-114-lakers-pierden-en-denver-howard-es-expulsado |
+| http://vivelohoy3.wpengine.com/basketball/8258321/chris-paul-keeps-clippers-on-top-in-battle-of-los-angeles |
+| http://vivelohoy3.wpengine.com/basketball/8262862/harden-brilla-y-guia-a-los-rockets-en-triunfo-125-112-ante-los-lakers |
+| http://vivelohoy3.wpengine.com/basketball/8321846/nba-all-star-media-day-en-vivo-desde-houston |
+| http://vivelohoy3.wpengine.com/basketball/8325234/fallece-jerry-buss-propietario-de-los-angeles-lakers |
+| http://vivelohoy3.wpengine.com/basketball/8350171/rodman-estos-heat-no-tendria-opcion-de-ganar-a-nuestros-chicago-bulls |
+
+### Deletion
+
+Let's say we wanted to delete the "basketball" category. I think it would happen something like this (to be revised and experimented with on safe data - 27/8/2014):
+
+```SQL
+DELETE FROM wp_term_relationships
+WHERE term_taxonomy_id = (SELECT taxonomy_id 
+                            FROM wp_term_taxonomy 
+                            WHERE term_id = (SELECT term_id 
+                                                FROM wp_terms 
+                                                WHERE name = "basketball"));
+
+DELETE FROM wp_term_taxonomy
+WHERE term_id = (SELECT term_id 
+                    FROM wp_terms 
+                    WHERE name = "basketball");
+
+DELETE FROM wp_terms
+WHERE name = "basketball";
+```
+
+Since the relationship of a post to a given category is stored in the `wp_term_relationships` table only, then I *think* this should remove the category without screwing up the associated posts.
