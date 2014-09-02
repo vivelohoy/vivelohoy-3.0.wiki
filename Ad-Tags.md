@@ -2,31 +2,31 @@
 
 A set of ad tags, or HTML code and corresponding JavaScript, are provided based on the structural type of page and the subject of that page:
 
-* [[Home Page (headline list)|home-page]]
+* [Home Page (headline list)](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#home-page)
 * Section Front
-  * [[Deportes|section-front---deportes]]
-  * [[Entretenimiento|Ad Tags: SECTION FRONT - ENTRETENIMIENTO]]
-  * [[Opinion|Ad Tags: SECTION FRONT - OPINION]]
-  * [[Noticias/Mundo|Ad Tags: SECTION FRONT - MUNDO]]
-  * [[Noticias/EEUU|Ad Tags: SECTION FRONT - EEUU]]
-  * [[Noticias/Chicago|Ad Tags: SECTION FRONT - CHICAGO]]
-  * [[Other|Ad Tags: SECTION FRONT - RUN OF SITE]]
+  * [Deportes](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#section-front---deportes)
+  * [Entretenimiento](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#section-front---entretenimiento)
+  * [Opinion](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#section-front---opinion)
+  * [Noticias/Mundo](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#section-front---mundo)
+  * [Noticias/EEUU](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#section-front---eeuu)
+  * [Noticias/Chicago](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#section-front---chicago)
+  * [Other](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#section-front---run-of-site)
 * Story
-  * [[Deportes|Ad Tags: STORY - DEPORTES]]
-  * [[Entretenimiento|Ad Tags: STORY - ENTRETENIMIENTO]]
-  * [[Opinion|Ad Tags: STORY - OPINION]]
-  * [[Noticias/Mundo|Ad Tags: STORY - MUNDO]]
-  * [[Noticias/EEUU|Ad Tags: STORY - EEUU]]
-  * [[Noticias/Chicago|Ad Tags: STORY - CHICAGO]]
-  * [[Other|Ad Tags: STORY - RUN OF SITE]]
+  * [Deportes](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#story---deportes)
+  * [Entretenimiento](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#story---entretenimiento)
+  * [Opinion](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#story---opinion)
+  * [Noticias/Mundo](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#story---mundo)
+  * [Noticias/EEUU](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#story---eeuu)
+  * [Noticias/Chicago](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#story---chicago)
+  * [Other](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#story---run-of-site)
 * Fotogalerias
-  * [[Deportes|Ad Tags: FOTOGALERIAS - DEPORTES]]
-  * [[Entretenimiento|Ad Tags: FOTOGALERIAS - ENTRETENIMIENTO]]
-  * [[Opinion|Ad Tags: FOTOGALERIAS - OPINION]]
-  * [[Noticias/Mundo|Ad Tags: FOTOGALERIAS - MUNDO]]
-  * [[Noticias/EEUU|Ad Tags: FOTOGALERIAS - EEUU]]
-  * [[Noticias/Chicago|Ad Tags: FOTOGALERIAS - CHICAGO]]
-  * [[Other|Ad Tags: FOTOGALERIAS - RUN OF SITE]]
+  * [Deportes](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#fotogalerias---deportes)
+  * [Entretenimiento](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#fotogalerias---entretenimiento)
+  * [Opinion](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#fotogalerias---opinion)
+  * [Noticias/Mundo](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#fotogalerias---mundo)
+  * [Noticias/EEUU](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#fotogalerias---eeuu)
+  * [Noticias/Chicago](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#fotogalerias---chicago)
+  * [Other](https://github.com/vivelohoy/vivelohoy-3.0/wiki/Ad-Tags#fotogalerias---run-of-site)
 
 ## Source Code
 
