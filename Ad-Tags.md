@@ -3,7 +3,6 @@
 A set of ad tags, or HTML code and corresponding JavaScript, are provided based on the structural type of page and the subject of that page:
 
 * [[Home Page (headline list)|Ad Tags: HOME PAGE HEADLINE LIST]]
-* [[Home Page (thumbnail list)|Ad Tags: HOME PAGE THUMB VIEW]]
 * Section Front
   * [[Deportes|Ad Tags: SECTION FRONT - DEPORTES]]
   * [[Entretenimiento|Ad Tags: SECTION FRONT - ENTRETENIMIENTO]]
