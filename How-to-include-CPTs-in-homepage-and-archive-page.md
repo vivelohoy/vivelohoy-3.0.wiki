@@ -10,7 +10,6 @@ function my_get_posts( $query ) {
 }
 </pre>
 
-***
 
 <pre>
 // CPTs to be included in category archive
