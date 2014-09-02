@@ -12,7 +12,7 @@ A set of ad tags, or HTML code and corresponding JavaScript, are provided based 
   * [[Noticias/EEUU|Ad Tags: SECTION FRONT - EEUU]]
   * [[Noticias/Chicago|Ad Tags: SECTION FRONT - CHICAGO]]
   * [[Other|Ad Tags: SECTION FRONT - RUN OF SITE]]
-* Story (structural type)
+* Story
   * [[Deportes|Ad Tags: STORY - DEPORTES]]
   * [[Entretenimiento|Ad Tags: STORY - ENTRETENIMIENTO]]
   * [[Opinion|Ad Tags: STORY - OPINION]]
