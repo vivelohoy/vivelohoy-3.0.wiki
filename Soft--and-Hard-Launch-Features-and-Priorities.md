@@ -1,4 +1,4 @@
-Soft Launch - Saturday, September 13 (Lucio is out of town September 6)
+Soft Launch - Saturday, September 13 (Lucio is out of town September 4-8)
 Hard Launch - November 15
 
 Time between soft and hard launch: 9 weeks
