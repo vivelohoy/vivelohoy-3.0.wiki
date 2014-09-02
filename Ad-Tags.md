@@ -2,9 +2,9 @@
 
 A set of ad tags, or HTML code and corresponding JavaScript, are provided based on the structural type of page and the subject of that page:
 
-* [[Home Page (headline list)|Ad Tags: HOME PAGE HEADLINE LIST]]
+* [[Home Page (headline list)|home-page]]
 * Section Front
-  * [[Deportes|Ad Tags: SECTION FRONT - DEPORTES]]
+  * [[Deportes|section-front---deportes]]
   * [[Entretenimiento|Ad Tags: SECTION FRONT - ENTRETENIMIENTO]]
   * [[Opinion|Ad Tags: SECTION FRONT - OPINION]]
   * [[Noticias/Mundo|Ad Tags: SECTION FRONT - MUNDO]]
