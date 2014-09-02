@@ -4,7 +4,7 @@
 - [ ] Reset WordPress settings on Production
   - [ ] Verify user roles - Administrator / Editor / Subscriber as described in #54 
   - [ ] Verify twentythirteen-child theme is activated
-  - [ ] Remove unused pages, see #105 
+  - [ ] Remove unused pages, see #105  
   - [ ] Verify Global Navigation Menu settings
         - [ ] Remove the Video link in menu
   - [ ] Verify JetPack still installed with Publicize and Shortcode Embeds components activated, connected to wordpress.com with holavivelohoy account
@@ -23,3 +23,8 @@
   - [ ] Embed new code in Vivelohoy 3.0
   - [ ] Test tracking, make sure Google can see it
 - [ ] Switch Omniture Analytics
+- [ ] Install these !IMPORTANT plugins
+  - [ ] [ACF](http://wordpress.org/plugins/advanced-custom-fields/) 
+  - [ ] [CPT](https://wordpress.org/plugins/custom-post-type-ui/)
+  - [ ] [ACF WP WYSIWYG](https://github.com/elliotcondon/acf-wordpress-wysiwyg-field)
+  - [ ] [Timber] (http://wordpress.org/plugins/timber-library/)
