@@ -37,8 +37,13 @@ Thursday - DB Dump / Media sync
 
 * take out switch of home page (between list view and thumb view)
 * [[Omniture]]
+  * Implement code
+  * Test functionality with Eli Schiff
 * [[Google Analytics]]
+  * Implement code
+  * Test functionality
 * ads on desktop
+  * [[Simplify ads to not be based on category|Ad Tags: Remove categorical ads]]
 * jetpack social syndication
 * attachment page
 * author page
@@ -46,8 +51,8 @@ Thursday - DB Dump / Media sync
   * remove email and put email icon
   * consistent color with social media icons
 * training
-* [[TypeKit fonts]]
-* [File bug in JetPack support forums for admin showing in Spanish](https://github.com/Automattic/jetpack/issues/1027)
+* [[TypeKit fonts]] - **replaced by Google Fonts due to high expense of licensing for our volume of traffic**
+* [File bug in JetPack support forums for admin showing in Spanish](https://github.com/Automattic/jetpack/issues/1027) - **RESOLVED**
 
 ## Post-Soft Launch Priorities
 1. [[Responsive Ads]]
