@@ -11,9 +11,7 @@ A set of ad tags, or HTML code and corresponding JavaScript, are provided based 
   * [[Noticias/Mundo|Ad Tags: SECTION FRONT - MUNDO]] (subject)
   * [[Noticias/EEUU|Ad Tags: SECTION FRONT - EEUU]] (subject)
   * [[Noticias/Chicago|Ad Tags: SECTION FRONT - CHICAGO]] (subject)
-  * [[Noticias|Ad Tags: SECTION FONT - NOTICIAS]] (subject)
   * [[Other|Ad Tags: SECTION FRONT - RUN OF SITE]] (subject)
-  * [[Fotogalerias|Ad Tags: SECTION FRONT - FOTOGALERIAS]] (subject)
 * Story (structural type)
   * [[Deportes|Ad Tags: STORY - DEPORTES]] (subject)
   * [[Entretenimiento|Ad Tags: STORY - ENTRETENIMIENTO]] (subject)
@@ -21,7 +19,6 @@ A set of ad tags, or HTML code and corresponding JavaScript, are provided based 
   * [[Noticias/Mundo|Ad Tags: STORY - MUNDO]] (subject)
   * [[Noticias/EEUU|Ad Tags: STORY - EEUU]] (subject)
   * [[Noticias/Chicago|Ad Tags: STORY - CHICAGO]] (subject)
-  * [[Noticias|Ad Tags: STORY - NOTICIAS]] (subject)
   * [[Other|Ad Tags: STORY - RUN OF SITE]] (subject)
 * Fotogalerias (structural type)
   * [[Deportes|Ad Tags: FOTOGALERIAS - DEPORTES]] (subject)
@@ -30,7 +27,7 @@ A set of ad tags, or HTML code and corresponding JavaScript, are provided based 
   * [[Noticias/Mundo|Ad Tags: FOTOGALERIAS - MUNDO]] (subject)
   * [[Noticias/EEUU|Ad Tags: FOTOGALERIAS - EEUU]] (subject)
   * [[Noticias/Chicago|Ad Tags: FOTOGALERIAS - CHICAGO]] (subject)
-  * [[Noticias|Ad Tags: FOTOGALERIAS - NOTICIAS]] (subject)
+  * [[Other|Ad Tags: FOTOGALERIAS - RUN OF SITE]] (subject)
 
 ### Source
 
