@@ -454,102 +454,102 @@ ORDER BY Count DESC;
 
 With output:
 
-Count  | Category
-------:| --------
-1550   | Noticias
-1205   | Los Ángeles
-532    | Negocios
-410    | Uncategorized
-251    | Vida
-164    | English
-162    | Música
-105    | Basquetbol
-96     | Cultura
-80     | Boxeo
-76     | Cine
-58     | Fotogalerías
-55     | América Latina
-53     | Fútbol
-53     | México
-37     | Padres
-29     | NFL
-25     | Literatura
-22     | Technologia
-16     | patrocinado
-13     | Emprendedores
-12     | Automovilismo
-11     | Béisbol
-10     | MMA
-7      | basketball
-6      | Sin categoría
-6      | sport
-5      | technology (general)
-5      | Baloncesto
-4      | health
-4      | cinema
-4      | lifestyle and leisure
-4      | Deporte
-4      | immigration
-4      | Narcotráfico
-3      | drug trafficking
-3      | National Basketball Association (North American Professional)
-3      | Bazar
-3      | politics
-3      | crime
-3      | music
-2      | labour
-2      | Inmigración
-2      | people
-2      | crime, law and justice
-2      | education
-2      | (US) National Football League (NFL) (North American)
-2      | arts, culture and entertainment
-1      | human interest
-1      | politics (general)
-1      | Crime organizado
-1      | debt market
-1      | mass media
-1      | election
-1      | music industry
-1      | accomplishment
-1      | ethics
-1      | Negocios (xeral)
-1      | Automobilismo
-1      | food
-1      | political campaigns
-1      | business (general)
-1      | shooting
-1      | company information
-1      | state budget and tax
-1      | Moda
-1      | Arte, cultura e espectáculos
-1      | fashion
-1      | human rights
-1      | religious event
-1      | social issue
-1      | telecommunication equipment
-1      | AIDS
-1      | Familia
-1      | news agency
-1      | Papa
-1      | health treatment
-1      | Ciclismo
-1      | Inmigrantes ilegais
-1      | Sida
-1      | culture (general)
-1      | macro economics
-1      | Estudantes
-1      | film festival
-1      | Olimpiadas
-1      | government debt
-1      | Política económica
-1      | boxing
-1      | senior citizens
-1      | cinema industry
-1      | criminal
-1      | disaster and accident
-1      | telecommunication service
-1      | engineering
-1      | family planning
-1      | award and prize
-1      | Fotografía
+Count  | Category | Map To
+------:| -------- | ------
+1550   | Noticias | 
+1205   | Los Ángeles | EEUU
+532    | Negocios | 
+410    | Uncategorized | 
+251    | Vida | 
+164    | English | 
+162    | Música | Entretenimiento
+105    | Basquetbol | Deportes
+96     | Cultura | Entretenimiento
+80     | Boxeo | Deportes
+76     | Cine | Entretenimiento
+58     | Fotogalerías | 
+55     | América Latina | Mundo
+53     | Fútbol | Deportes
+53     | México | Mundo
+37     | Padres | 
+29     | NFL | Deportes
+25     | Literatura | Entretenimiento
+22     | Technologia | 
+16     | patrocinado | 
+13     | Emprendedores | 
+12     | Automovilismo | 
+11     | Béisbol | Deportes
+10     | MMA | Deportes
+7      | basketball | Deportes
+6      | Sin categoría | 
+6      | sport | Deportes
+5      | technology (general) | 
+5      | Baloncesto | 
+4      | health | 
+4      | cinema | Entretenimiento
+4      | lifestyle and leisure | Entretenimiento
+4      | Deporte | Deportes
+4      | immigration | 
+4      | Narcotráfico | 
+3      | drug trafficking | 
+3      | National Basketball Association (North American Professional) | Deportes
+3      | Bazar | 
+3      | politics | 
+3      | crime | 
+3      | music | Entretenimiento
+2      | labour | 
+2      | Inmigración | EEUU
+2      | people | 
+2      | crime, law and justice | 
+2      | education | 
+2      | (US) National Football League (NFL) (North American) | Deportes
+2      | arts, culture and entertainment | Entretenimiento
+1      | human interest | 
+1      | politics (general) | 
+1      | Crime organizado | 
+1      | debt market | 
+1      | mass media | 
+1      | election | 
+1      | music industry | Entretenimiento
+1      | accomplishment | 
+1      | ethics | 
+1      | Negocios (xeral) | 
+1      | Automobilismo | 
+1      | food | 
+1      | political campaigns | 
+1      | business (general) | 
+1      | shooting | 
+1      | company information | 
+1      | state budget and tax | 
+1      | Moda | 
+1      | Arte, cultura e espectáculos | Entretenimiento
+1      | fashion | Entretenimiento
+1      | human rights | 
+1      | religious event | 
+1      | social issue | 
+1      | telecommunication equipment | 
+1      | AIDS | 
+1      | Familia | 
+1      | news agency | 
+1      | Papa | 
+1      | health treatment | 
+1      | Ciclismo | 
+1      | Inmigrantes ilegais | 
+1      | Sida | 
+1      | culture (general) | Entretenimiento
+1      | macro economics | 
+1      | Estudantes | 
+1      | film festival | 
+1      | Olimpiadas | 
+1      | government debt | 
+1      | Política económica | 
+1      | boxing | 
+1      | senior citizens | 
+1      | cinema industry | 
+1      | criminal | 
+1      | disaster and accident | 
+1      | telecommunication service | 
+1      | engineering | 
+1      | family planning | 
+1      | award and prize | 
+1      | Fotografía | 
