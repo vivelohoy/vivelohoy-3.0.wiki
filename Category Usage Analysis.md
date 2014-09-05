@@ -553,3 +553,22 @@ Count  | Category | Map To
 1      | family planning | 
 1      | award and prize | 
 1      | Fotografía | 
+
+### Mapping Categories
+
+Let's say we want to assign all posts currently categorized with "music" to the category "Entretenimiento". We can do accomplish that with the following:
+
+```sql
+INSERT INTO wp_term_relationships (object_id, term_taxonomy_id, term_order)
+SELECT posts.ID, taxonomy.term_taxonomy_id, 0
+FROM
+    (SELECT DISTINCT ID
+     FROM tmp_irrelevant_post_categories
+     WHERE Category = "music") AS posts,
+    (SELECT wp_term_taxonomy.term_taxonomy_id AS term_taxonomy_id
+     FROM wp_term_taxonomy
+     JOIN wp_terms
+         ON wp_terms.term_id = wp_term_taxonomy.term_id
+     WHERE wp_term_taxonomy.taxonomy = "category"
+         AND wp_terms.name = "Entretenimiento") AS taxonomy;
+```
