@@ -29,6 +29,10 @@
   - [ ] [ACF WP WYSIWYG](https://github.com/elliotcondon/acf-wordpress-wysiwyg-field)
   - [ ] [Timber] (http://wordpress.org/plugins/timber-library/)
 - [ ] Login as each user and test posting
+  - [ ] Fernando Diaz
+    - [ ] Create and publish post
+    - [ ] Test appearance of post on front page
+    - [ ] Delete post
   - [ ] Gisela Orozco
     - [ ] Create and publish post
     - [ ] Test appearance of post on front page
