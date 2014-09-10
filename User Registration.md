@@ -1,4 +1,3 @@
-
 ## Third Party Providers
 
 ### General User Registration Service
@@ -8,7 +7,7 @@
 * [Auth0](https://auth0.com)
 * [LoginRadius](http://www.loginradius.com/)
 
-## Commenting-Related Registration Service
+### Commenting-Related Registration Service
 
 * [Disqus](https://disqus.com/admin/wordpress/) for WordPress
 * [LiveFyre](http://web.livefyre.com/)
