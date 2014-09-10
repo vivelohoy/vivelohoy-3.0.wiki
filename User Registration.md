@@ -14,3 +14,10 @@
 * [LiveFyre](http://web.livefyre.com/)
   - [Sidenotes](http://web.livefyre.com/streamhub/#liveSidenotes)
   - [LiveComments](http://web.livefyre.com/streamhub/#liveComments)
+
+## Questions
+
+* What does the user registration process look like? How many steps are involved?
+* How customizable is the user registration process?
+* Can we customize what information we gather from users?
+* Can we get information on how far people went in the registration process before giving up?
