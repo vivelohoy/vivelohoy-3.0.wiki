@@ -6,6 +6,7 @@
   - [Developer's Guide](http://developers.gigya.com/010_Developer_Guide)
 * [Auth0](https://auth0.com)
 * [LoginRadius](http://www.loginradius.com/)
+  - [WordPress Plugin](http://wordpress.org/plugins/loginradius-for-wordpress/)
 
 ### Commenting-Related Registration Service
 
