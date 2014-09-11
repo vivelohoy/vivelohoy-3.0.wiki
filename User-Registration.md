@@ -15,6 +15,11 @@
   - [Sidenotes](http://web.livefyre.com/streamhub/#liveSidenotes)
   - [LiveComments](http://web.livefyre.com/streamhub/#liveComments)
 
+### Current Reasons Why People May Want to Register
+
+* To leave comments
+
+
 ## Questions
 
 * What does the user registration process look like? How many steps are involved?
