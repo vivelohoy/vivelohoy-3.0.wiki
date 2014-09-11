@@ -1,5 +1,4 @@
 ## Stock Wordpress Registration Process:
- * It seems that the only reason users register on ViveloHoy is to make comments. Here is the process users go through in order to make comments.
 
 1. A user finishes reading a story and comes to the bottom of the content and comes to the comment section:
 ![](https://lh3.googleusercontent.com/xqiTOrrvqorGr7eNy6eqjXXnaxdpFqBSWClXlig1AT2dV6WlNUnWnOqWw1nz4La3nxg9G1nBdto=w1396-h629)
@@ -17,3 +16,7 @@
 ![] (https://lh5.googleusercontent.com/mBLUSGNLGqtPFzdNwO7KLGZlKrZ6Urqqn9BTY1pwZZ4Gaaj4jX0W6IvKaR8Ho0hCU4mrYIret68=w1396-h629)
 
 6. User is lost in the WP Dashboard and has to find their way back to the post where they initially wanted to comment.
+
+### Notes:
+ * It seems that the only reason users register on ViveloHoy is to make comments. Here is the process users go through in order to make comments.
+ * Although the registration process takes users away from the post they want to comment, some are able to return to the post and still comment. I wonder how many users register and then leave because of the process... 
