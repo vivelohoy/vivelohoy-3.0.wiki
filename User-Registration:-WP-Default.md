@@ -19,4 +19,4 @@
 
 ### Notes:
  * It seems that the only reason users register on ViveloHoy is to make comments. Here is the process users go through in order to make comments.
- * Although the registration process takes users away from the post they want to comment, some are able to return to the post and still comment. I wonder how many users register and then leave because of the process... 
+ * Although the registration process takes users away from the post they want to comment, some are able to return to the post and still comment.
