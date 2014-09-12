@@ -73,3 +73,4 @@
     - [ ] Create and publish post
     - [ ] Test appearance of post on front page
     - [ ] Delete post
+- [ ] Email our users to notify that website has been switched, provide login information, URL for admin
