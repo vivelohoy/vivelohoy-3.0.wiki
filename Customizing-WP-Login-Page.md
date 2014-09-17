@@ -104,3 +104,28 @@ if ( (isset($_GET['action']) && $_GET['action'] != 'logout') || (isset($_POST['l
         }
 }
 ```
+
+## Adding new fields in Registration window
+ - Here we ask for the user's first name
+```
+// output the form field
+add_action('register_form', 'ad_register_fields');
+function ad_register_fields() {
+?>
+    <p>
+        <label for="firstname"><?php _e('First Name') ?><br />
+        <input type="firstname" name="firstname" id="firstname" class="input" value="<?php echo esc_attr($_POST['firstname']); ?>" size="25" tabindex="20" />
+        </label>
+    </p>
+<?php
+}
+
+// save new first name
+add_filter('pre_user_first_name', 'ad_user_firstname');
+function ad_user_firstname($firstname) {
+    if (isset($_POST['firstname'])) {
+        $firstname = $_POST['firstname'];
+    }
+    return $firstname;
+}
+```
