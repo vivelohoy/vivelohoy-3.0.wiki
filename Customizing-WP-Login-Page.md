@@ -1,6 +1,7 @@
 ## Create directory and styles.css
  - Create  a directory called "login" in the theme directory
- - Create login-styles.css 
+ - Create login-styles.css and save in "login" folder
+ - Add logo.png  to "login" folder
 
 ## Function to call login-styles.css
 ```
