@@ -1,5 +1,7 @@
 In photo galleries, we want to count a pageview for each image viewed. Since we're showing all images on one page instead of one image per page, we would otherwise get only one pageview now rather than as many pageviews as there are images. In order to do this, we need to use JavaScript to trigger a pageview action with each analytics suite we're using when an image enters the viewport.
 
+We can use [jquery-waypoints](http://imakewebthings.com/jquery-waypoints/examples/scroll-analytics/) for triggering JavaScript when an element scrolls into the viewport.
+
 ## Analytics
 
 ### Adobe Omniture Analytics
