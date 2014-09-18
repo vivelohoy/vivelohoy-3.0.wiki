@@ -8,7 +8,7 @@ In photo galleries, we want to count a pageview for each image viewed. Since we'
 
 ### Google Analytics
 
-Instantiating Google Analytics happens in [analyticstracking.php]():
+Instantiating Google Analytics happens in [analyticstracking.php](https://github.com/vivelohoy/vivelohoy-3.0/blob/master/wp-content/themes/twentythirteen-child/analyticstracking.php):
 
 ```javascript
 <script>
