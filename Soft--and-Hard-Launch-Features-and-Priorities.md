@@ -55,7 +55,7 @@ Thursday - DB Dump / Media sync
 * [File bug in JetPack support forums for admin showing in Spanish](https://github.com/Automattic/jetpack/issues/1027) - **RESOLVED**
 
 ## Post-Soft Launch Priorities
-1. [[Responsive Ads]] + [[Browserstack]]
+1. [[Responsive Ads]]
 2. Jetpack Social Syndication Training
 3. [[User Registration]]
 4. Comments
@@ -68,6 +68,7 @@ Thursday - DB Dump / Media sync
 11. [[Content Creation Style Guide]]
 
 ## THIRD COLUMN
+* Performance testing ([[Browserstack]])
 * ratings for homepage - vote up/down
 * better analytics
 * endless scroll
