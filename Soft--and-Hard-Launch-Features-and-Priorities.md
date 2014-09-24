@@ -55,26 +55,24 @@ Thursday - DB Dump / Media sync
 * [File bug in JetPack support forums for admin showing in Spanish](https://github.com/Automattic/jetpack/issues/1027) - **RESOLVED**
 
 ## Post-Soft Launch Priorities
-1. [[Responsive Ads]]
-2. Jetpack Social Syndication Training
-3. [[User Registration]]
-4. Comments
-5. Contributors
-6. [[Attachment Page Plus]]
-7. [[Email Newsletters]]
-8. [[EditFlow]]
-9. ACF/CPT
-10. [[Atomic Sharing]]
-11. [[Content Creation Style Guide]]
+* [[Responsive Ads]]
+* [[Social Syndication]]
+* [[User Registration]]
+* Comments
+* Contributors
+* [[Email Newsletters]]
+* [[EditFlow]]
+* ACF/CPT
+* [[Content Creation Style Guide]]
 
 ## THIRD COLUMN
 * Performance testing ([[Browserstack]])
+* [[Atomic Sharing]]
+* [[Attachment Page Plus]]
 * ratings for homepage - vote up/down
-* better analytics
-* endless scroll
 * [Barley](http://getbarley.com/)
 * Photosite(attachment page with carousel, showing all attachment photos, exif)
-* [PhoneGap](http://phonegap.com/)
+
 * Carousel for gallery post type
 * text ads captions 
 * auto publish wires
@@ -83,3 +81,6 @@ Thursday - DB Dump / Media sync
 
 ## FOURTH COLUMN
 * Analytics reports on content broken down by author
+* endless scroll
+* better analytics
+* [PhoneGap](http://phonegap.com/)
