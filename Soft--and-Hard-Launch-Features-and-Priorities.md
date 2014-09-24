@@ -9,7 +9,7 @@ Friday - DB Load
 Thursday - DB Dump / Media sync
 [Checklist](https://github.com/vivelohoy/wp-migrate-scripts/)
 
-##Soft Launch
+##Soft Launch - **DONE**
 * HOME PAGE
  * typekit font in the body serif font - **REPLACED BY GOOGLE FONTS**
  * helvetica font for sans-serif font
