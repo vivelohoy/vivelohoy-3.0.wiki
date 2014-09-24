@@ -8,3 +8,11 @@
 * **Author** – somebody who can publish and manage their own posts.
 * **Contributor** – somebody who can write and manage their own posts but cannot publish them.
 * **Subscriber** – somebody who can only manage their profile.
+
+## Who can...
+
+### Comment?
+
+### Create Posts?
+
+### Publish Posts?
