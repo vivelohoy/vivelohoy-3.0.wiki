@@ -1,3 +1,12 @@
+## Terminology
+
+* **Leaderboard** - 
+* **Cube** - 
+* **Run Of Site** -
+* **Ad Position** - 
+* **GPT** - 
+* **DFP** - 
+
 ## Structure by Content and Page Type
 
 We are serving different ad positions depending on the type of page:
