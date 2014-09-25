@@ -1,3 +1,7 @@
+## Original Source
+
+* [[Ad Tags]] - Exact code as provided by Scott Smith of Digital Advertising Operations.
+
 ## Implementation
 
 * [GPT Reference on defineSlot() method](https://developers.google.com/doubleclick-gpt/reference?rd=1#googletag.defineSlot)
@@ -6,6 +10,3 @@
 
 * [Debugging GPT DFP ads](https://support.google.com/dfp_sb/answer/181070)
 
-## Original Source
-
-* [[Ad Tags]] - Exact code as provided by Scott Smith of Digital Advertising Operations.
