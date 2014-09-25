@@ -29,5 +29,8 @@ We are also serving different sets of ads depending on the category in category 
 
 * [StackOverflow question about significance of complicated ad container IDs](http://stackoverflow.com/questions/10228785/how-can-i-generate-google-dfp-tags-automatically)
 
-* [Debugging GPT DFP ads](https://support.google.com/dfp_sb/answer/181070)
+* [How to Use Google DFP on a Responsive Website](http://exisweb.net/how-to-use-google-adsense-on-a-responsive-website)
 
+## Debugging
+
+* [Debugging GPT DFP ads](https://support.google.com/dfp_sb/answer/181070)
