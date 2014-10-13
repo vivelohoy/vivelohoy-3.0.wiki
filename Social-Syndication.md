@@ -7,7 +7,7 @@ There are a few plugins and systems that serve this purpose:
 3. MailChimp's [Social](https://wordpress.org/plugins/social/)
 4. [CoSchedule](http://coschedule.com/)
 
-## JetPack Publicize
+## [JetPack Publicize](http://jetpack.me/support/publicize/)
 
 Part of JetPack, the one-size-fits-all meta plugin, Publicize allows you to link social media accounts on a site-wide and per-user basis simultaneously and then auto-post to these accounts whenever a post is published. JetPack is developed by Automattic and provided for free to give non-wordpress.com users some of the same features that are available to those who run on wordpress.com. As a result, many of the features (including Publicize) require wordpress.com accounts.
 
@@ -22,7 +22,7 @@ The two biggest caveats for using JetPack Publicize are that each user, whether 
 - Tumblr
 - Path
 
-## NextScripts Social Networks Auto-Poster
+## [NextScripts Social Networks Auto-Poster](https://wordpress.org/plugins/social-networks-auto-poster-facebook-twitter-g/)
 
 Based on the average user rating, number of downloads, number of social networks it supports, and other basic indicators of success it would seem like SNAP is a great solution. Actually trying to set it up paints a different picture.
 
@@ -39,7 +39,7 @@ Furthermore, in order to use more than one account per social network, which is 
 - Tumblr
 - (many others)
 
-## MailChimp Social
+## [MailChimp Social](https://wordpress.org/plugins/social/)
 
 This only shares to Facebook and Twitter, and appears to be broken for WordPress 4.0.
 
@@ -48,7 +48,7 @@ This only shares to Facebook and Twitter, and appears to be broken for WordPress
 - Facebook
 - Twitter
 
-## CoSchedule
+## [CoSchedule](http://coschedule.com/)
 
 This is a third party service that costs $10/month but offers a great deal more than simply syndicating posts. It's more like [EditFlow](http://editflow.org/) in the respect that it's intended to be used as an editorial calendar. 
 
