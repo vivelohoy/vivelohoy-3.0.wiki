@@ -1,11 +1,12 @@
 When someone publishes a new story on the site, we want to facilitate sharing that story on social networks related to Hoy and the author. In the past, this has been done manually by the author by first publishing the story, then copying the URL to a manually created post on Facebook or Twitter using this URL. This adds a lot of extra time that our writers could be writing, and it leaves a lot of room for error (such as forgetting to post to Facebook/Twitter).
 
-There are a few plugins and systems that serve this purpose:
+There are several plugins and systems that serve this purpose:
 
 1. [[JetPack]]'s [Publicize](http://jetpack.me/support/publicize/)
 2. NextScripts' [Social Networks Auto-Poster](https://wordpress.org/plugins/social-networks-auto-poster-facebook-twitter-g/)
 3. MailChimp's [Social](https://wordpress.org/plugins/social/)
 4. [CoSchedule](http://coschedule.com/)
+5. [WP to Twitter](https://wordpress.org/plugins/wp-to-twitter/)
 
 ## [JetPack Publicize](http://jetpack.me/support/publicize/)
 
@@ -61,3 +62,11 @@ CoSchedule does not appear to allow adding social media accounts in a hierarchic
 - Google+
 - LinkedIn
 - Tumblr
+
+## [WP to Twitter](https://wordpress.org/plugins/wp-to-twitter/)
+
+This plugin only works with Twitter, and requires [buying a premium license for $99](https://www.joedolson.com/wp-tweets-pro/) in order to allow authors to link their own Twitter accounts with the plugin.
+
+### Social media networks supported
+
+- Twitter
