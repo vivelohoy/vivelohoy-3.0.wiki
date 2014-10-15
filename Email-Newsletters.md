@@ -42,6 +42,8 @@ It would make most sense to initially work within the MailChimp system to get a 
   * Leticia Espinosa - http://vivelohoy.com/author/leticia-espinosa/feed/
   * Octavio Lopez - http://vivelohoy.com/author/octavio-lopez/feed/
 
+#### more research
+
 - More info from MailChimp on customizing your RSS feed: http://blog.mailchimp.com/rss-to-email-enhancement-for-publishers/
 - Some simple example code for adding an image to the RSS feed can be found in the source to this plugin: https://wordpress.org/plugins/wp-rss-images/
 - This thread on the WordPress support forums has to do with including images in MailChimp using the RSS-to-email feature: https://wordpress.org/support/topic/rss-feed-in-mail-chimp-featured-images
