@@ -211,6 +211,8 @@ http://www.vivelohoy.com/noticias/mundo/8422290/redes-sociales-y-moviles-claves-
 </description>
 ```
 
+(**NOTE**: In this example, the text `<p>The post <a rel="nofollow" href="http://www.vivelohoy.com/noticias/mundo/8422290/redes-sociales-y-moviles-claves-para-predecir-la-expansion-del-ebola">Redes sociales y móviles, claves para predecir la expansión del ébola</a> appeared first on <a rel="nofollow" href="http://www.vivelohoy.com">Vivelohoy</a>.</p>` was added by the WordPress SEO plugin. In order to remove that, you must go into the RSS settings section in the WordPress SEO plugin ([as noted in this stackoverflow thread](http://wordpress.stackexchange.com/a/111253)))
+
 #### WordPress Field: Post Content
 
 ##### MailChimp RSS Merge Tag
