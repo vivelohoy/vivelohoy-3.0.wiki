@@ -43,3 +43,11 @@ jQuery('input:checkbox')
     })
     .length;
 ```
+
+After all categories are processed in this manner, there are still categories left that already existed in the same name as Tags and need to be removed by hand. This can be done quickly from phpMyAdmin using the following query that avoids deleting the categories we care about:
+
+```sql
+DELETE FROM wp_term_taxonomy WHERE taxonomy = 'category' AND term_id NOT IN (4, 5, 12, 13, 19, 22, 24);
+```
+
+When this is done on Production, the cache needs to be purged from the WP Engine general settings control panel accessible from the WP Admin.
