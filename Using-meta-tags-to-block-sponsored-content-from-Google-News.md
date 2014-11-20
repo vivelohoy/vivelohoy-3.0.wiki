@@ -28,3 +28,7 @@ The date and time must be specified in the RFC 850 format. This information is t
  - Forbes: `<meta name="googlebot-news" content="noindex,nofollow" />`
 
  - New York Times: `<meta name="robots" content="nofollow" />` `<meta name="googlebot-news" content="noindex" />`
+
+### And Google will not like you if you mix sponsored content with news content
+ - More info here: 
+http://googlenewsblog.blogspot.com/2013/03/a-reminder-about-promotional-and.html
