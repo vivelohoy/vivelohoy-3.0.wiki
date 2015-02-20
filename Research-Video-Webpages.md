@@ -1,0 +1,30 @@
+# List of Video Sites
+Here we will list video sites, how they work and list what we like from each.
+
+## CNN
+Link: http://edition.cnn.com/videos
+- Dark background
+- Auto-plays top video
+- Video Category sections w/thumbnails
+
+![image](https://cloud.githubusercontent.com/assets/4227347/6306841/650d1ee2-b8fc-11e4-92f0-809a5376912f.png)
+
+## NYT
+Link: http://www.nytimes.com/video
+- Almost full width video gallery
+- Grey: #999 background color
+- Video category sections w/thumbnails
+- Videos continue to the next one automatically in single video post
+
+![image](https://cloud.githubusercontent.com/assets/4227347/6308811/0f5c5150-b90d-11e4-9ca2-c6075d038651.png)
+![image](https://cloud.githubusercontent.com/assets/4227347/6308940/29a14f9c-b90e-11e4-93fa-9eda06985095.png)
+
+## Univision
+Link: http://uvideos.com
+- Full width video gallery
+- Video category section w/thumbnails
+
+![image](https://cloud.githubusercontent.com/assets/4227347/6309394/c246d588-b912-11e4-8931-7a4d3464d16b.png)
+![image](https://cloud.githubusercontent.com/assets/4227347/6309550/1ac37062-b914-11e4-9f7a-1101ab45aa1d.png)
+
+
