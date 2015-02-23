@@ -27,4 +27,16 @@ Link: http://uvideos.com
 ![image](https://cloud.githubusercontent.com/assets/4227347/6309394/c246d588-b912-11e4-8931-7a4d3464d16b.png)
 ![image](https://cloud.githubusercontent.com/assets/4227347/6309550/1ac37062-b914-11e4-9f7a-1101ab45aa1d.png)
 
+## WSJ - Post TV
+Link: http://www.washingtonpost.com/posttv
+- dark background
+- right sidebar playlist
 
+![image](https://cloud.githubusercontent.com/assets/4227347/6332406/c31ff3f6-bb4a-11e4-81d1-6a2a8b25e719.png)
+
+## The Verge
+Link:
+
+- top video gallery
+- video sections with full width image for some sections
+- when a video is paused it displays other videos to watch
