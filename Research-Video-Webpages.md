@@ -40,3 +40,26 @@ Link:
 - top video gallery
 - video sections with full width image for some sections
 - when a video is paused it displays other videos to watch
+
+![image](https://cloud.githubusercontent.com/assets/4227347/6334362/be5874f6-bb59-11e4-9891-e9780e19376a.png)
+
+
+## PBS Video
+Link: 
+
+- dark background
+- video gallery
+- sections and channels
+
+![image](https://cloud.githubusercontent.com/assets/4227347/6334315/6f3076da-bb59-11e4-8fee-a2d7988f6d57.png)
+
+## Wired
+Link:
+
+- dark background for video player only
+- video section of most popular videos only
+- video playlist on the right side of the single video player
+
+![image](https://cloud.githubusercontent.com/assets/4227347/6334408/12ce8a7a-bb5a-11e4-8dbf-ec5564262898.png)
+
+
